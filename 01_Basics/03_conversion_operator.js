@@ -17,6 +17,7 @@ Converts its operand to a number.*/
 // let un=undefined
 // let num4=+un
 
+
 // console.table([
 //     {oldValue:age,oldType:typeof age,Newvalue:number,newType:typeof number},
 //     {oldValue:loggedin,oldType:typeof loggedin,Newvalue:num,newType:typeof num},
