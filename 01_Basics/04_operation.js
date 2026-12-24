@@ -40,6 +40,7 @@ console.log(num1,num2,num3)
 
 
 
+
 // prefix snd postfix operator
 let x=34;
 const y=x++;
