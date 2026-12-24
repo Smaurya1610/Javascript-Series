@@ -20,7 +20,7 @@ console.log(name)
 // On Heap
 let userone={
     email:"sameer@1619",
-    upi:"upi@bhil"
+    upi:"upi@bhel"
 }
  let usertwo=userone
  usertwo.email="sani@1616"
